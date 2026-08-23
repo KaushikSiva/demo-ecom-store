@@ -5,6 +5,8 @@ EXPECTED_FIELD = "total_cents"
 
 
 class CheckoutPayload(BaseModel):
+    """The compatible checkout contract used by the passing baseline PR."""
+
     customer_name: str = Field(min_length=2, max_length=80)
     email: EmailStr
     product_id: str
